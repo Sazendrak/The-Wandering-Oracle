@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-10-27T14:16:20.165Z",
+    "generated": "2026-12-31T00:41:52.184Z",
     "source": "The Wandering Handbook — Phase 11",
-    "total_entries": 492
+    "total_entries": 505
   },
   "entries": {
     "animate bone hulk": {
@@ -164,6 +164,12 @@
       "level": 6,
       "school": "Abjuration"
     },
+    "faux phantasm": {
+      "type": "spell",
+      "name": "Faux Phantasm",
+      "level": 6,
+      "school": "Conjuration"
+    },
     "fey duelist": {
       "type": "subclass",
       "name": "Fey Duelist",
@@ -251,6 +257,12 @@
       "type": "subclass",
       "name": "House of Light",
       "parent_class": "Cleric"
+    },
+    "jerry's second skin": {
+      "type": "spell",
+      "name": "Jerry's Second Skin",
+      "level": 3,
+      "school": "Abjuration"
     },
     "leomund's lamentable belaborment": {
       "type": "spell",
@@ -518,6 +530,12 @@
       "level": 0,
       "school": "Evocation"
     },
+    "thuviel's omen": {
+      "type": "spell",
+      "name": "Thuviel's Omen",
+      "level": 8,
+      "school": "Illusion"
+    },
     "thuviel's vindication": {
       "type": "spell",
       "name": "Thuviel's Vindication",
@@ -589,6 +607,12 @@
       "level": 2,
       "school": "Conjuration"
     },
+    "weavethief": {
+      "type": "spell",
+      "name": "Weavethief",
+      "level": 0,
+      "school": "Unknown"
+    },
     "weighted weapon": {
       "type": "spell",
       "name": "Weighted Weapon",
@@ -618,6 +642,12 @@
       "name": "Aci Feather",
       "rarity": "common",
       "item_type": "Wondrous"
+    },
+    "aegis bow": {
+      "type": "item",
+      "name": "Aegis Bow",
+      "rarity": "rare",
+      "item_type": "Weapon"
     },
     "alchemist's soothing tea": {
       "type": "item",
@@ -945,6 +975,12 @@
       "type": "item",
       "name": "Craorag Dromlach",
       "rarity": "legendary",
+      "item_type": "Weapon"
+    },
+    "crossbow of four": {
+      "type": "item",
+      "name": "Crossbow of Four",
+      "rarity": "very rare",
       "item_type": "Weapon"
     },
     "crown of the four seasons": {
@@ -1458,6 +1494,12 @@
       "rarity": "rare",
       "item_type": "Wondrous"
     },
+    "robe of thayan arcana": {
+      "type": "item",
+      "name": "Robe of Thayan Arcana",
+      "rarity": "very rare",
+      "item_type": "Wondrous"
+    },
     "rocket pack": {
       "type": "item",
       "name": "Rocket Pack",
@@ -1848,6 +1890,10 @@
       "type": "subclass",
       "name": "Exorcist",
       "parent_class": "Unknown"
+    },
+    "graftwright": {
+      "type": "class",
+      "name": "Graftwright"
     },
     "greaser": {
       "type": "subclass",
@@ -2298,6 +2344,11 @@
       "name": "Templar",
       "parent_class": "Cleric"
     },
+    "the netjeru": {
+      "type": "subclass",
+      "name": "The Netjeru",
+      "parent_class": "Warlock"
+    },
     "the undead lord": {
       "type": "subclass",
       "name": "The Undead lord",
@@ -2307,6 +2358,11 @@
       "type": "subclass",
       "name": "Umbral Lord Patron",
       "parent_class": "Warlock"
+    },
+    "warrior of the spirit": {
+      "type": "subclass",
+      "name": "Warrior of the Spirit",
+      "parent_class": "Monk"
     },
     "warrior of the unbound mind": {
       "type": "subclass",
@@ -2477,6 +2533,11 @@
       "name": "Blessing of Moradin",
       "boon_type": "blessing"
     },
+    "blessing of the masked lord (blessed shadow)": {
+      "type": "boon",
+      "name": "Blessing of the Masked Lord (Blessed Shadow)",
+      "boon_type": "blessing"
+    },
     "blessing of the masked lord (soulbind)": {
       "type": "boon",
       "name": "Blessing of the Masked Lord (Soulbind)",
@@ -2500,6 +2561,11 @@
     "blessing of the swift hunter": {
       "type": "boon",
       "name": "Blessing of the Swift Hunter",
+      "boon_type": "blessing"
+    },
+    "blessing of thoth": {
+      "type": "boon",
+      "name": "Blessing of Thoth",
       "boon_type": "blessing"
     },
     "blessing of understanding (rework)": {
@@ -2669,6 +2735,12 @@
       "name": "Dragonwrought Kobold",
       "size": null,
       "speed": 30
+    },
+    "dune dwarf": {
+      "type": "race",
+      "name": "Dune Dwarf",
+      "size": null,
+      "speed": 25
     },
     "faerie elf": {
       "type": "race",

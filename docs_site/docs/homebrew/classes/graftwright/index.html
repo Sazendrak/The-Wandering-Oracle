@@ -1,0 +1,728 @@
+<!doctype html>
+<html lang="en" dir="ltr" class="docs-wrapper plugin-docs plugin-id-default docs-version-current docs-doc-page docs-doc-id-homebrew/classes/graftwright" data-has-hydrated="false">
+<head>
+<meta charset="UTF-8">
+<meta name="generator" content="Docusaurus v3.10.1">
+<title data-rh="true">Graftwright | The Wandering Handbook</title><meta data-rh="true" name="viewport" content="width=device-width,initial-scale=1"><meta data-rh="true" name="twitter:card" content="summary_large_image"><meta data-rh="true" property="og:url" content="https://sazendrak.github.io/The-Wandering-Oracle/docs/homebrew/classes/graftwright"><meta data-rh="true" property="og:locale" content="en"><meta data-rh="true" name="docusaurus_locale" content="en"><meta data-rh="true" name="docsearch:language" content="en"><meta data-rh="true" name="docusaurus_version" content="current"><meta data-rh="true" name="docusaurus_tag" content="docs-default-current"><meta data-rh="true" name="docsearch:version" content="current"><meta data-rh="true" name="docsearch:docusaurus_tag" content="docs-default-current"><meta data-rh="true" property="og:title" content="Graftwright | The Wandering Handbook"><meta data-rh="true" name="description" content="Graftwright homebrew content for The Wandering Realm."><meta data-rh="true" property="og:description" content="Graftwright homebrew content for The Wandering Realm."><link data-rh="true" rel="icon" href="/The-Wandering-Oracle/img/favicon.ico"><link data-rh="true" rel="canonical" href="https://sazendrak.github.io/The-Wandering-Oracle/docs/homebrew/classes/graftwright"><link data-rh="true" rel="alternate" href="https://sazendrak.github.io/The-Wandering-Oracle/docs/homebrew/classes/graftwright" hreflang="en"><link data-rh="true" rel="alternate" href="https://sazendrak.github.io/The-Wandering-Oracle/docs/homebrew/classes/graftwright" hreflang="x-default"><script data-rh="true" type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Classes","item":"https://sazendrak.github.io/The-Wandering-Oracle/docs/category/classes"},{"@type":"ListItem","position":2,"name":"Graftwright","item":"https://sazendrak.github.io/The-Wandering-Oracle/docs/homebrew/classes/graftwright"}]}</script><link rel="stylesheet" href="/The-Wandering-Oracle/assets/css/styles.6f418af7.css">
+<script src="/The-Wandering-Oracle/assets/js/runtime~main.5e5aff71.js" defer="defer"></script>
+<script src="/The-Wandering-Oracle/assets/js/main.e89739ef.js" defer="defer"></script>
+</head>
+<body>
+<svg style="display: none;"><defs>
+<symbol id="theme-svg-external-link" viewBox="0 0 24 24"><path fill="currentColor" d="M21 13v10h-21v-19h12v2h-10v15h17v-8h2zm3-12h-10.988l4.035 4-6.977 7.07 2.828 2.828 6.977-7.07 4.125 4.172v-11z"/></symbol>
+</defs></svg>
+<script>!function(){var t=function(){try{return new URLSearchParams(window.location.search).get("docusaurus-theme")}catch(t){}}()||function(){try{return window.localStorage.getItem("theme")}catch(t){}}();document.documentElement.setAttribute("data-theme",t||"light"),document.documentElement.setAttribute("data-theme-choice",t||"light")}(),function(){try{const c=new URLSearchParams(window.location.search).entries();for(var[t,e]of c)if(t.startsWith("docusaurus-data-")){var a=t.replace("docusaurus-data-","data-");document.documentElement.setAttribute(a,e)}}catch(t){}}()</script><div id="__docusaurus"><div role="region" aria-label="Skip to main content"><a class="skipToContent_fXgn" href="#__docusaurus_skipToContent_fallback">Skip to main content</a></div><nav aria-label="Main" class="theme-layout-navbar navbar navbar--fixed-top"><div class="navbar__inner"><div class="theme-layout-navbar-left navbar__items"><button aria-label="Toggle navigation bar" aria-expanded="false" class="navbar__toggle clean-btn" type="button"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path stroke="currentColor" stroke-linecap="round" stroke-miterlimit="10" stroke-width="2" d="M4 7h22M4 15h22M4 23h22"></path></svg></button><a class="navbar__brand" href="/The-Wandering-Oracle/"><b class="navbar__title text--truncate">The Wandering Handbook</b></a><a class="navbar__item navbar__link" href="/The-Wandering-Oracle/docs/core/character/character-creation">Core Rules</a><a aria-current="page" class="navbar__item navbar__link navbar__link--active" href="/The-Wandering-Oracle/docs/category/classes">Homebrew</a><a class="navbar__item navbar__link" href="/The-Wandering-Oracle/docs/lore/elysium-floating-city-in-the-sky">Lore</a><a class="navbar__item navbar__link" href="/The-Wandering-Oracle/docs/srd/">SRD Reference</a><a class="navbar__item navbar__link" href="/The-Wandering-Oracle/catalog">Catalog</a></div><div class="theme-layout-navbar-right navbar__items navbar__items--right"><div class="toggle_vylO colorModeToggle_DEke"><button class="clean-btn toggleButton_gllP toggleButtonDisabled_aARS" type="button" disabled="" title="system mode" aria-label="Switch between dark and light mode (currently system mode)"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP lightToggleIcon_pyhR"><path fill="currentColor" d="M12,9c1.65,0,3,1.35,3,3s-1.35,3-3,3s-3-1.35-3-3S10.35,9,12,9 M12,7c-2.76,0-5,2.24-5,5s2.24,5,5,5s5-2.24,5-5 S14.76,7,12,7L12,7z M2,13l2,0c0.55,0,1-0.45,1-1s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S1.45,13,2,13z M20,13l2,0c0.55,0,1-0.45,1-1 s-0.45-1-1-1l-2,0c-0.55,0-1,0.45-1,1S19.45,13,20,13z M11,2v2c0,0.55,0.45,1,1,1s1-0.45,1-1V2c0-0.55-0.45-1-1-1S11,1.45,11,2z M11,20v2c0,0.55,0.45,1,1,1s1-0.45,1-1v-2c0-0.55-0.45-1-1-1C11.45,19,11,19.45,11,20z M5.99,4.58c-0.39-0.39-1.03-0.39-1.41,0 c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0s0.39-1.03,0-1.41L5.99,4.58z M18.36,16.95 c-0.39-0.39-1.03-0.39-1.41,0c-0.39,0.39-0.39,1.03,0,1.41l1.06,1.06c0.39,0.39,1.03,0.39,1.41,0c0.39-0.39,0.39-1.03,0-1.41 L18.36,16.95z M19.42,5.99c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06c-0.39,0.39-0.39,1.03,0,1.41 s1.03,0.39,1.41,0L19.42,5.99z M7.05,18.36c0.39-0.39,0.39-1.03,0-1.41c-0.39-0.39-1.03-0.39-1.41,0l-1.06,1.06 c-0.39,0.39-0.39,1.03,0,1.41s1.03,0.39,1.41,0L7.05,18.36z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP darkToggleIcon_wfgR"><path fill="currentColor" d="M9.37,5.51C9.19,6.15,9.1,6.82,9.1,7.5c0,4.08,3.32,7.4,7.4,7.4c0.68,0,1.35-0.09,1.99-0.27C17.45,17.19,14.93,19,12,19 c-3.86,0-7-3.14-7-7C5,9.07,6.81,6.55,9.37,5.51z M12,3c-4.97,0-9,4.03-9,9s4.03,9,9,9s9-4.03,9-9c0-0.46-0.04-0.92-0.1-1.36 c-0.98,1.37-2.58,2.26-4.4,2.26c-2.98,0-5.4-2.42-5.4-5.4c0-1.81,0.89-3.42,2.26-4.4C12.92,3.04,12.46,3,12,3L12,3z"></path></svg><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" class="toggleIcon_g3eP systemToggleIcon_QzmC"><path fill="currentColor" d="m12 21c4.971 0 9-4.029 9-9s-4.029-9-9-9-9 4.029-9 9 4.029 9 9 9zm4.95-13.95c1.313 1.313 2.05 3.093 2.05 4.95s-0.738 3.637-2.05 4.95c-1.313 1.313-3.093 2.05-4.95 2.05v-14c1.857 0 3.637 0.737 4.95 2.05z"></path></svg></button></div><div class="navbarSearchContainer_Bca1"><div class="navbar__search searchBarContainer_NW3z" dir="ltr"><input placeholder="Search" aria-label="Search" class="navbar__search-input searchInput_YFbd" value=""><div class="loadingRing_RJI3 searchBarLoadingRing_YnHq"><div></div><div></div><div></div><div></div></div></div></div></div></div><div role="presentation" class="navbar-sidebar__backdrop"></div></nav><div id="__docusaurus_skipToContent_fallback" class="theme-layout-main main-wrapper mainWrapper_z2l0"><div class="docsWrapper_hBAB"><button aria-label="Scroll back to top" class="clean-btn theme-back-to-top-button backToTopButton_sjWU" type="button"></button><div class="docRoot_UBD9"><aside class="theme-doc-sidebar-container docSidebarContainer_YfHR"><div class="sidebarViewport_aRkj"><div class="sidebar_njMd"><nav aria-label="Docs sidebar" class="menu thin-scrollbar menu_SIkG"><ul class="theme-doc-sidebar-menu menu__list"><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--active" href="/The-Wandering-Oracle/docs/category/classes"><span title="Classes" class="categoryLinkLabel_W154">Classes</span></a><button aria-label="Collapse sidebar category &#x27;Classes&#x27;" aria-expanded="true" type="button" class="clean-btn menu__caret"></button></div><ul class="menu__list"><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/blood-hunter-(version-x)"><span title="Blood Hunter (Version X)" class="linkLabel_WmDU">Blood Hunter (Version X)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/blood-hunter-version-x"><span title="Blood Hunter (Version X)" class="linkLabel_WmDU">Blood Hunter (Version X)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/bombardier"><span title="Bombardier" class="linkLabel_WmDU">Bombardier</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/bulwark"><span title="Bulwark" class="linkLabel_WmDU">Bulwark</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/channeler"><span title="Channeler" class="linkLabel_WmDU">Channeler</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/drifter"><span title="Drifter" class="linkLabel_WmDU">Drifter</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/exorcist"><span title="Exorcist" class="linkLabel_WmDU">Exorcist</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link menu__link--active" aria-current="page" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/graftwright"><span title="Graftwright" class="linkLabel_WmDU">Graftwright</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/greaser"><span title="Greaser" class="linkLabel_WmDU">Greaser</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/harbinger"><span title="Harbinger" class="linkLabel_WmDU">Harbinger</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/jade-lord"><span title="Jade Lord" class="linkLabel_WmDU">Jade Lord</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/juggernaut"><span title="Juggernaut" class="linkLabel_WmDU">Juggernaut</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/justiciar"><span title="Justiciar" class="linkLabel_WmDU">Justiciar</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/medic"><span title="Medic" class="linkLabel_WmDU">Medic</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/medium"><span title="Medium" class="linkLabel_WmDU">Medium</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/oracle"><span title="Oracle" class="linkLabel_WmDU">Oracle</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/pathfinder"><span title="Pathfinder" class="linkLabel_WmDU">Pathfinder</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/performer"><span title="Performer" class="linkLabel_WmDU">Performer</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/physicist"><span title="Physicist" class="linkLabel_WmDU">Physicist</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/practitioner"><span title="Practitioner" class="linkLabel_WmDU">Practitioner</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/prestige-classes"><span title="Prestige Classes" class="linkLabel_WmDU">Prestige Classes</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/primal-avatar"><span title="Primal Avatar" class="linkLabel_WmDU">Primal Avatar</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/psi-tracker"><span title="Psi Tracker" class="linkLabel_WmDU">Psi Tracker</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/pugilist-class"><span title="Pugilist Class" class="linkLabel_WmDU">Pugilist Class</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/ranger-(version-x)"><span title="Ranger (Version X)" class="linkLabel_WmDU">Ranger (Version X)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/ranger-version-x"><span title="Ranger (Version X)" class="linkLabel_WmDU">Ranger (Version X)</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/ranger-wildtrak"><span title="Ranger Wildtrak" class="linkLabel_WmDU">Ranger Wildtrak</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/rook"><span title="Rook" class="linkLabel_WmDU">Rook</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/sage"><span title="Sage" class="linkLabel_WmDU">Sage</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/scrapper"><span title="Scrapper" class="linkLabel_WmDU">Scrapper</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/shinobi"><span title="Shinobi" class="linkLabel_WmDU">Shinobi</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/spiritualist"><span title="Spiritualist" class="linkLabel_WmDU">Spiritualist</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/sublime-bard"><span title="Sublime Bard" class="linkLabel_WmDU">Sublime Bard</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/swindler"><span title="Swindler" class="linkLabel_WmDU">Swindler</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/the-gunslinger"><span title="The Gunslinger" class="linkLabel_WmDU">The Gunslinger</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/undead-sovereign"><span title="Undead Sovereign" class="linkLabel_WmDU">Undead Sovereign</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/warmage"><span title="Warmage" class="linkLabel_WmDU">Warmage</span></a></li><li class="theme-doc-sidebar-item-link theme-doc-sidebar-item-link-level-2 menu__list-item homebrew-class"><a class="menu__link" tabindex="0" href="/The-Wandering-Oracle/docs/homebrew/classes/wizard-version-x"><span title="Wizard (Version X)" class="linkLabel_WmDU">Wizard (Version X)</span></a></li></ul></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/subclasses--archetypes"><span title="Subclasses &amp; Archetypes" class="categoryLinkLabel_W154">Subclasses &amp; Archetypes</span></a><button aria-label="Expand sidebar category &#x27;Subclasses &amp; Archetypes&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/races"><span title="Races" class="categoryLinkLabel_W154">Races</span></a><button aria-label="Expand sidebar category &#x27;Races&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/spells"><span title="Spells" class="categoryLinkLabel_W154">Spells</span></a><button aria-label="Expand sidebar category &#x27;Spells&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/feats"><span title="Feats" class="categoryLinkLabel_W154">Feats</span></a><button aria-label="Expand sidebar category &#x27;Feats&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/boons--blessings"><span title="Boons &amp; Blessings" class="categoryLinkLabel_W154">Boons &amp; Blessings</span></a><button aria-label="Expand sidebar category &#x27;Boons &amp; Blessings&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/items"><span title="Items" class="categoryLinkLabel_W154">Items</span></a><button aria-label="Expand sidebar category &#x27;Items&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/class-feature-mods"><span title="Class Feature Mods" class="categoryLinkLabel_W154">Class Feature Mods</span></a><button aria-label="Expand sidebar category &#x27;Class Feature Mods&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist" href="/The-Wandering-Oracle/docs/category/other-homebrew"><span title="Other Homebrew" class="categoryLinkLabel_W154">Other Homebrew</span></a><button aria-label="Expand sidebar category &#x27;Other Homebrew&#x27;" aria-expanded="false" type="button" class="clean-btn menu__caret"></button></div></li><li class="theme-doc-sidebar-item-category theme-doc-sidebar-item-category-level-1 menu__list-item menu__list-item--collapsed"><div class="menu__list-item-collapsible"><a class="categoryLink_byQd menu__link menu__link--sublist menu__link--sublist-caret" role="button" aria-expanded="false" href="/The-Wandering-Oracle/docs/homebrew/monsters/dog-and-hound"><span title="monsters" class="categoryLinkLabel_W154">monsters</span></a></div></li></ul></nav></div></div></aside><main class="docMainContainer_TBSr"><div class="container padding-top--md padding-bottom--lg"><div class="row"><div class="col docItemCol_VOVn"><div class="docItemContainer_Djhp"><article><nav class="theme-doc-breadcrumbs breadcrumbsContainer_Z_bl" aria-label="Breadcrumbs"><ul class="breadcrumbs"><li class="breadcrumbs__item"><a aria-label="Home page" class="breadcrumbs__link" href="/The-Wandering-Oracle/"><svg viewBox="0 0 24 24" class="breadcrumbHomeIcon_YNFT"><path d="M10 19v-5h4v5c0 .55.45 1 1 1h3c.55 0 1-.45 1-1v-7h1.7c.46 0 .68-.57.33-.87L12.67 3.6c-.38-.34-.96-.34-1.34 0l-8.36 7.53c-.34.3-.13.87.33.87H5v7c0 .55.45 1 1 1h3c.55 0 1-.45 1-1z" fill="currentColor"></path></svg></a></li><li class="breadcrumbs__item"><a class="breadcrumbs__link" href="/The-Wandering-Oracle/docs/category/classes"><span>Classes</span></a></li><li class="breadcrumbs__item breadcrumbs__item--active"><span class="breadcrumbs__link">Graftwright</span></li></ul></nav><div class="tocCollapsible_ETCw theme-doc-toc-mobile tocMobile_ITEo"><button type="button" class="clean-btn tocCollapsibleButton_TO0P">On this page</button></div><div class="theme-doc-markdown markdown"><header><h1>Graftwright</h1></header>
+<p><em>A Forgotten Realms Homebrew Class for 5.5e</em></p>
+<p><em>Smokepowder hangs over the Lantanese docks. The sellsword in the alley has knuckles of rune-etched mithral, lenses that read the Weave around you, and a spine threaded with clockwork that fires faster than thought. Every graft made them deadlier — and every graft took a little more of who they were.</em></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="the-graftwright-class">The Graftwright Class<a href="#the-graftwright-class" class="hash-link" aria-label="Direct link to The Graftwright Class" title="Direct link to The Graftwright Class" translate="no">​</a></h2>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="overview">Overview<a href="#overview" class="hash-link" aria-label="Direct link to Overview" title="Direct link to Overview" translate="no">​</a></h3>
+<p>The Graftwright is a full 1–20 class for 2024-rules (5.5e) games in the Forgotten Realms: a sellsword who trades flesh for arcane grafts of clockwork and mithral bound to the Weave, spends Charge to overchannel them, and risks Burnout every time they push past their Humanity. Every graftwright shares the same core frame and five perk trees; the specialization at 3rd level decides whether you become a rune-wired lone gun, a thief of the Weave itself, or a quicksilver duelist who steals moments from time.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grafts-in-the-realms">Grafts in the Realms<a href="#grafts-in-the-realms" class="hash-link" aria-label="Direct link to Grafts in the Realms" title="Direct link to Grafts in the Realms" translate="no">​</a></h3>
+<p>Graftcraft began on Lantan, where Gond&#x27;s faithful learned to bind clockwork to living flesh with Weave-etched runes. The art has since spread to back-alley artificers in Waterdeep, guild-surgeons in Calimshan, and the experimenters of Thay. Grafts are magic items: inside an antimagic field, your grafts are suppressed and you lose their benefits.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="creating-a-graftwright">Creating a Graftwright<a href="#creating-a-graftwright" class="hash-link" aria-label="Direct link to Creating a Graftwright" title="Direct link to Creating a Graftwright" translate="no">​</a></h3>
+<p><em>Missing.</em></p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="graftwright-table">Graftwright Table<a href="#graftwright-table" class="hash-link" aria-label="Direct link to Graftwright Table" title="Direct link to Graftwright Table" translate="no">​</a></h2>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Level</th><th>PB</th><th>Features</th><th>Graft Capacity</th><th>Charge</th><th>Perks</th></tr></thead><tbody><tr><td>1st</td><td>+2</td><td>Grafts, Arcane Lenses</td><td>2</td><td>—</td><td>—</td></tr><tr><td>2nd</td><td>+2</td><td>Charge, Overchannel, Skill Trees</td><td>2</td><td>2</td><td>2</td></tr><tr><td>3rd</td><td>+2</td><td>Graftwright Specialization</td><td>3</td><td>3</td><td>2</td></tr><tr><td>4th</td><td>+2</td><td>Ability Score Improvement</td><td>3</td><td>4</td><td>2</td></tr><tr><td>5th</td><td>+3</td><td>Extra Attack, Sellsword&#x27;s Instincts</td><td>4</td><td>5</td><td>2</td></tr><tr><td>6th</td><td>+3</td><td>Specialization feature</td><td>4</td><td>6</td><td>2</td></tr><tr><td>7th</td><td>+3</td><td>Perk</td><td>4</td><td>7</td><td>3</td></tr><tr><td>8th</td><td>+3</td><td>Ability Score Improvement</td><td>5</td><td>8</td><td>3</td></tr><tr><td>9th</td><td>+4</td><td>Perk</td><td>5</td><td>9</td><td>4</td></tr><tr><td>10th</td><td>+4</td><td>Specialization feature</td><td>5</td><td>10</td><td>4</td></tr><tr><td>11th</td><td>+4</td><td>Redline, Integrated Arsenal</td><td>6</td><td>11</td><td>4</td></tr><tr><td>12th</td><td>+4</td><td>Ability Score Improvement</td><td>6</td><td>12</td><td>4</td></tr><tr><td>13th</td><td>+5</td><td>Perk</td><td>6</td><td>13</td><td>5</td></tr><tr><td>14th</td><td>+5</td><td>Specialization feature</td><td>7</td><td>14</td><td>5</td></tr><tr><td>15th</td><td>+5</td><td>Perk</td><td>7</td><td>15</td><td>6</td></tr><tr><td>16th</td><td>+5</td><td>Ability Score Improvement</td><td>7</td><td>16</td><td>6</td></tr><tr><td>17th</td><td>+6</td><td>Perk</td><td>8</td><td>17</td><td>7</td></tr><tr><td>18th</td><td>+6</td><td>Perk</td><td>8</td><td>18</td><td>8</td></tr><tr><td>19th</td><td>+6</td><td>Ability Score Improvement</td><td>8</td><td>19</td><td>8</td></tr><tr><td>20th</td><td>+6</td><td>Living Legend</td><td>8</td><td>20</td><td>8</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="class-features">Class Features<a href="#class-features" class="hash-link" aria-label="Direct link to Class Features" title="Direct link to Class Features" translate="no">​</a></h2>
+<p>As a Graftwright, you gain the following features at the listed levels. Your <strong>Graft save DC</strong> = 8 + your Proficiency Bonus + your Intelligence modifier.</p>
+<p><strong>Primary Ability:</strong> Dexterity or Strength, plus Intelligence</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="hit-points">Hit Points<a href="#hit-points" class="hash-link" aria-label="Direct link to Hit Points" title="Direct link to Hit Points" translate="no">​</a></h3>
+<p><strong>Hit Point Die:</strong> d10 per Graftwright level</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="proficiencies">Proficiencies<a href="#proficiencies" class="hash-link" aria-label="Direct link to Proficiencies" title="Direct link to Proficiencies" translate="no">​</a></h3>
+<p><strong>Saving Throw Proficiencies:</strong> Dexterity and Constitution</p>
+<p><strong>Skill Proficiencies:</strong> Choose 3: Acrobatics, Athletics, Deception, Insight, Intimidation, Investigation, Perception, Sleight of Hand, Stealth, Survival</p>
+<p><strong>Weapon Proficiencies:</strong> Simple and Martial weapons (and Lantanese smokepowder firearms, if your campaign uses them)</p>
+<p><strong>Tool Proficiencies:</strong> Tinker&#x27;s Tools and Thieves&#x27; Tools</p>
+<p><strong>Armor Training:</strong> Light and Medium armor</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="equipment">Equipment<a href="#equipment" class="hash-link" aria-label="Direct link to Equipment" title="Direct link to Equipment" translate="no">​</a></h3>
+<p><strong>Starting Equipment:</strong> Choose A or B: (A) Studded Leather Armor, Shortsword, Hand Crossbow, 20 Bolts, Tinker&#x27;s Tools, Thieves&#x27; Tools, Explorer&#x27;s Pack, and 10 GP; or (B) 150 GP</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="multiclassing">Multiclassing<a href="#multiclassing" class="hash-link" aria-label="Direct link to Multiclassing" title="Direct link to Multiclassing" translate="no">​</a></h3>
+<p>To multiclass into Graftwright you need Dexterity or Strength 13 and Intelligence 13. You gain the d10 Hit Die, Light armor training, Martial weapons, and Tinker&#x27;s Tools.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="grafts">Grafts<a href="#grafts" class="hash-link" aria-label="Direct link to Grafts" title="Direct link to Grafts" translate="no">​</a></h3>
+<p><em>1st level</em></p>
+<p>Your body is a platform for grafts. You can have a number of grafts installed equal to your Graft Capacity (see the class table), choosing from the Graft Catalog. Each graft has a minimum level, a body slot, and a Strain value (see Humanity &amp; Burnout).</p>
+<p>When you finish a Long Rest with Tinker&#x27;s Tools, you can uninstall any number of grafts and install new ones you meet the level for. Each slot holds one graft: Eyes, Mind, Bones, Nerves, Skin, Heart, Arms, Legs, and Core.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="arcane-lenses">Arcane Lenses<a href="#arcane-lenses" class="hash-link" aria-label="Direct link to Arcane Lenses" title="Direct link to Arcane Lenses" translate="no">​</a></h3>
+<p><em>1st level</em></p>
+<p>Your eyes are gnomish lenses etched with divination runes. You have Darkvision out to 60 feet. As a Bonus Action, you can study one creature you can see within 60 feet. You learn whether its current HP is above or below half, its AC, and any damage Resistances, Immunities, or Vulnerabilities it has. The creature counts as <strong>Studied</strong> by you for 1 minute.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="charge">Charge<a href="#charge" class="hash-link" aria-label="Direct link to Charge" title="Direct link to Charge" translate="no">​</a></h3>
+<p><em>2nd level</em></p>
+<p>Your grafts draw on a reserve of stored arcane power called Charge. Your maximum Charge equals your Graftwright level, as shown in the class table. You regain all expended Charge when you finish a Short or Long Rest.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="overchannel">Overchannel<a href="#overchannel" class="hash-link" aria-label="Direct link to Overchannel" title="Direct link to Overchannel" translate="no">​</a></h3>
+<p><em>2nd level</em></p>
+<p>You can spend Charge to push your grafts past their wards. You know the following Overchannel options:</p>
+<ul>
+<li class=""><strong>Quickening Pulse (1 Charge).</strong> As a Bonus Action, take the Dash or Disengage action, and your Speed increases by 10 feet until the end of the turn.</li>
+<li class=""><strong>Seeker&#x27;s Mark (1 Charge).</strong> As a Bonus Action, choose a creature you can see. Your next attack roll against it this turn has Advantage.</li>
+<li class=""><strong>Numbing Glyph (1 Charge).</strong> As a Reaction when you take damage, reduce it by 1d10 + your Constitution modifier.</li>
+</ul>
+<p><strong>Pushing It.</strong> If you lack the Charge for an Overchannel or Specialization feature, you can use it anyway by spending 2 Humanity for each Charge you are missing.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="skill-trees">Skill Trees<a href="#skill-trees" class="hash-link" aria-label="Direct link to Skill Trees" title="Direct link to Skill Trees" translate="no">​</a></h3>
+<p><em>2nd level</em></p>
+<p>You gain perks from the five Skill Trees: Forged, Swift, Artifice, Mind, and Nerve. The Perks column of the class table shows how many you know. Whenever you gain a level, you can replace one perk with another you qualify for. From level 7 on, a level that grants a perk grants no other class feature, so the perk is that level&#x27;s big choice.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="graftwright-specialization">Graftwright Specialization<a href="#graftwright-specialization" class="hash-link" aria-label="Direct link to Graftwright Specialization" title="Direct link to Graftwright Specialization" translate="no">​</a></h3>
+<p><em>3rd level</em></p>
+<p>Choose a specialization: Smokesworn, Weavethief, or Quicksilver. Each grants its own core graft, which doesn&#x27;t count against your Graft Capacity (its Strain still counts).</p>
+<ul>
+<li class=""><a title="smokesworn" class="" href="/The-Wandering-Oracle/docs/homebrew/other/smokesworn">Smokesworn</a></li>
+<li class=""><a title="weavethief" class="" href="/The-Wandering-Oracle/docs/homebrew/spells/weavethief">Weavethief</a></li>
+<li class=""><a title="quicksilver" class="" href="/The-Wandering-Oracle/docs/homebrew/other/quicksilver">Quicksilver</a></li>
+</ul>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ability-score-improvement">Ability Score Improvement<a href="#ability-score-improvement" class="hash-link" aria-label="Direct link to Ability Score Improvement" title="Direct link to Ability Score Improvement" translate="no">​</a></h3>
+<p><em>4th level</em></p>
+<p>You gain the Ability Score Improvement feat or another feat you qualify for. You gain this feature again at levels 8, 12, 16, and 19.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="extra-attack">Extra Attack<a href="#extra-attack" class="hash-link" aria-label="Direct link to Extra Attack" title="Direct link to Extra Attack" translate="no">​</a></h3>
+<p><em>5th level</em></p>
+<p>You can attack twice instead of once whenever you take the Attack action on your turn.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="sellswords-instincts">Sellsword&#x27;s Instincts<a href="#sellswords-instincts" class="hash-link" aria-label="Direct link to Sellsword&#x27;s Instincts" title="Direct link to Sellsword&#x27;s Instincts" translate="no">​</a></h3>
+<p><em>5th level</em></p>
+<p>You can&#x27;t be surprised while you aren&#x27;t Incapacitated.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="redline">Redline<a href="#redline" class="hash-link" aria-label="Direct link to Redline" title="Direct link to Redline" translate="no">​</a></h3>
+<p><em>11th level</em></p>
+<p>On your turn, you can take one additional action, but can only use the Attack action once per turn. Once you use this feature, you can&#x27;t do so again until you finish a Short or Long Rest, unless you spend 3 Humanity to use it again.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="integrated-arsenal">Integrated Arsenal<a href="#integrated-arsenal" class="hash-link" aria-label="Direct link to Integrated Arsenal" title="Direct link to Integrated Arsenal" translate="no">​</a></h3>
+<p><em>11th level</em></p>
+<p>Attacks made with your grafts and Unarmed Strikes count as magical. Your Humanity maximum increases by 2.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="ability-score-improvement-1">Ability Score Improvement<a href="#ability-score-improvement-1" class="hash-link" aria-label="Direct link to Ability Score Improvement" title="Direct link to Ability Score Improvement" translate="no">​</a></h3>
+<p><em>19th level</em></p>
+<p>You gain the Ability Score Improvement feat or another feat you qualify for.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="living-legend">Living Legend<a href="#living-legend" class="hash-link" aria-label="Direct link to Living Legend" title="Direct link to Living Legend" translate="no">​</a></h3>
+<p><em>20th level</em></p>
+<p>Your name is spoken in every tavern from Waterdeep to Lantan. When you roll Initiative, you regain 4 Charge. Once per Long Rest, as a Bonus Action, you can enter <strong>Zero Point</strong> for 1 minute: your Overchannel options cost 0 Charge, you are immune to Burnout, and you can&#x27;t be reduced below 1 Hit Point. When Zero Point ends, you gain 1 Exhaustion level.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="humanity--burnout">Humanity &amp; Burnout<a href="#humanity--burnout" class="hash-link" aria-label="Direct link to Humanity &amp; Burnout" title="Direct link to Humanity &amp; Burnout" translate="no">​</a></h2>
+<p>Grafts cost you something: every graft and every push spends Humanity, and running out risks Burnout, a frenzy as raw Weave floods your mind. You track one number, your current Humanity, the way you track Hit Points.</p>
+<p><strong>Humanity maximum</strong> = 10 + your Wisdom modifier + twice your Proficiency Bonus − the total Strain of your installed grafts. You can&#x27;t install a graft that would reduce your maximum below 1.</p>
+<p><strong>Spending Humanity.</strong> Pushing It, Redline, and some Specialization features spend Humanity. A Short Rest restores Humanity equal to your Proficiency Bonus; a Long Rest restores all of it.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="burnout">Burnout<a href="#burnout" class="hash-link" aria-label="Direct link to Burnout" title="Direct link to Burnout" translate="no">​</a></h3>
+<p>When your Humanity drops to 0, you enter Burnout. Humanity can&#x27;t drop below 0, and spending Humanity while at 0 also puts you in Burnout.</p>
+<p>Burnout lasts 1 minute or until you finish a Short Rest. While in Burnout:</p>
+<ul>
+<li class="">Your weapon and Unarmed Strike damage rolls gain a +2 bonus.</li>
+<li class="">You can&#x27;t tell friend from foe. On each of your turns, you must move toward and attack the nearest creature you can see, if able.</li>
+<li class="">You can&#x27;t take Reactions other than Opportunity Attacks, and you can&#x27;t maintain Concentration.</li>
+</ul>
+<p>When Burnout ends, you regain 1 Humanity and gain 1 Exhaustion level. No feature can make you immune to this Exhaustion. If you enter Burnout three times without finishing a Long Rest, you roll on the Long-Term Madness table (2014 Dungeon Master&#x27;s Guide, also in SRD 5.1) and suffer that effect for its listed duration (1d10 × 10 hours). Only a Greater Restoration spell or more powerful magic can end it early.</p>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="example">Example<a href="#example" class="hash-link" aria-label="Direct link to Example" title="Direct link to Example" translate="no">​</a></h3>
+<p>A 5th-level graftwright with Wisdom 12 and three grafts totalling 5 Strain has a Humanity maximum of 12 (10 + 1 + 6 − 5). Pushing It twice spends 4 Humanity, leaving 8; a Short Rest then restores 3.</p>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="skill-trees-1">Skill Trees<a href="#skill-trees-1" class="hash-link" aria-label="Direct link to Skill Trees" title="Direct link to Skill Trees" translate="no">​</a></h2>
+<p>Each tree has four tiers; higher tiers need both a level and earlier perks from the same tree.</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tier</th><th>Requirement</th></tr></thead><tbody><tr><td>1</td><td>None</td></tr><tr><td>2</td><td>Level 5+, 1 perk from this tree</td></tr><tr><td>3</td><td>Level 11+, 2 perks from this tree</td></tr><tr><td>4 (Capstone)</td><td>Level 17+, 3 perks from this tree</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="forged--toughness-and-raw-force">Forged — toughness and raw force<a href="#forged--toughness-and-raw-force" class="hash-link" aria-label="Direct link to Forged — toughness and raw force" title="Direct link to Forged — toughness and raw force" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tier</th><th>Perk</th><th>Effect</th></tr></thead><tbody><tr><td>1</td><td>Painkiller</td><td>When you spend a Hit Point Die, add your Constitution modifier twice.</td></tr><tr><td>1</td><td>Heavy Lifter</td><td>You count as one size larger for carrying, pushing, and grappling, and have Advantage on checks to escape a grapple.</td></tr><tr><td>2</td><td>Juggernaut</td><td>While Bloodied, damage you take from attacks is reduced by your Proficiency Bonus.</td></tr><tr><td>2</td><td>Wrecking Ball</td><td>When you Shove a creature into a wall or another creature, both take 1d8 + your Strength modifier Bludgeoning damage.</td></tr><tr><td>3</td><td>Second Heart</td><td>Once per Long Rest, when you drop to 0 HP but aren&#x27;t killed, you drop to 1 HP instead and regain HP equal to your level.</td></tr><tr><td>3</td><td>Living Construct</td><td>You have Resistance to Poison damage and Immunity to the Poisoned condition and disease. You don&#x27;t need to breathe, and you gain a +1 bonus to AC.</td></tr><tr><td>4</td><td>Unbreakable Body</td><td>Strength or Constitution +2 (max 22). You&#x27;re immune to the Frightened and Prone conditions.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="swift--speed-and-evasion">Swift — speed and evasion<a href="#swift--speed-and-evasion" class="hash-link" aria-label="Direct link to Swift — speed and evasion" title="Direct link to Swift — speed and evasion" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tier</th><th>Perk</th><th>Effect</th></tr></thead><tbody><tr><td>1</td><td>Quick Draw</td><td>You draw or stow two weapons when you would draw or stow one, and add 1d4 to Initiative.</td></tr><tr><td>1</td><td>Fluid Motion</td><td>You gain a Climb Speed and Swim Speed equal to your Speed.</td></tr><tr><td>2</td><td>Running Strike</td><td>When you take the Dash action, you can make one weapon attack as part of it.</td></tr><tr><td>2</td><td>Deflection</td><td>Reaction when hit: add your Proficiency Bonus to AC against that attack. Uses: PB per Long Rest.</td></tr><tr><td>2</td><td>Hardwired Reflexes</td><td>When an effect lets you make a Dexterity save to take half damage, you take no damage on a success and half on a failure (not while Incapacitated).</td></tr><tr><td>3</td><td>Flow State</td><td>Once per turn, when you reduce a creature to 0 HP, you regain 1 Charge.</td></tr><tr><td>4</td><td>Untouchable</td><td>Dexterity +2 (max 22). The first attack roll against you each round has Disadvantage.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="artifice--weapons-and-gear">Artifice — weapons and gear<a href="#artifice--weapons-and-gear" class="hash-link" aria-label="Direct link to Artifice — weapons and gear" title="Direct link to Artifice — weapons and gear" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tier</th><th>Perk</th><th>Effect</th></tr></thead><tbody><tr><td>1</td><td>Tinkerer</td><td>During a Short Rest, tune one weapon: it becomes a +1 weapon until your next Long Rest.</td></tr><tr><td>1</td><td>Gadgeteer</td><td>After each Long Rest, build 2 grenades (Firebomb: 3d6 Fire, 10-ft radius; Flashpowder: Blinded; Disruptor: Constructs Stunned). Dex save vs your Graft DC; throw as an action, 60 ft.</td></tr><tr><td>2</td><td>Arc-Charged Strikes</td><td>Once per turn when you hit, spend 1 Charge to deal an extra 2d6 Lightning damage.</td></tr><tr><td>2</td><td>Graft Surgeon</td><td>You can swap grafts on a Short Rest, and your Humanity maximum increases by 1.</td></tr><tr><td>2</td><td>Field Patch</td><td>As a Bonus Action, spend 2 Charge to restore 2d8 + your level HP and up to 2 Humanity to yourself or a willing creature you touch.</td></tr><tr><td>3</td><td>Seeking Shots</td><td>Your ranged attacks ignore Half and Three-Quarters Cover, and long range doesn&#x27;t impose Disadvantage.</td></tr><tr><td>3</td><td>Optimized Frame</td><td>Choose one installed graft; its Strain becomes 0. You can change the choice when you finish a Long Rest.</td></tr><tr><td>4</td><td>Prototype Graft</td><td>Intelligence +2 (max 22). The total Strain of your installed grafts is reduced by 2.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="mind--processing-and-tactics">Mind — processing and tactics<a href="#mind--processing-and-tactics" class="hash-link" aria-label="Direct link to Mind — processing and tactics" title="Direct link to Mind — processing and tactics" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tier</th><th>Perk</th><th>Effect</th></tr></thead><tbody><tr><td>1</td><td>Warded Psyche</td><td>Your Humanity maximum increases by 2.</td></tr><tr><td>1</td><td>Pattern Recognition</td><td>Your first attack roll each turn against a Studied creature gains a +2 bonus.</td></tr><tr><td>1</td><td>Clockwork Foresight</td><td>Add your Intelligence modifier (minimum +1) to Initiative rolls.</td></tr><tr><td>2</td><td>Spotter&#x27;s Sigil</td><td>Allies within 30 ft of you add 1d4 to their first attack roll each turn against a creature you&#x27;ve Studied.</td></tr><tr><td>2</td><td>Deep Reservoir</td><td>Your Charge maximum increases by half your Intelligence Modifier (minimum 1).</td></tr><tr><td>2</td><td>Mind Ward</td><td>You have Advantage on saves against being Charmed, Frightened, or Stunned, and against effects that would read your thoughts.</td></tr><tr><td>3</td><td>Cold Calculus</td><td>Once per turn when you fail an attack roll or saving throw, spend 1 Charge to reroll it. You must use the new roll.</td></tr><tr><td>4</td><td>Weave Ascendant</td><td>Intelligence or Wisdom +2 (max 22). You have Telepathy out to 60 ft and are immune to the Charmed condition.</td></tr></tbody></table>
+<h3 class="anchor anchorTargetStickyNavbar_Vzrq" id="nerve--composure-and-lethality">Nerve — composure and lethality<a href="#nerve--composure-and-lethality" class="hash-link" aria-label="Direct link to Nerve — composure and lethality" title="Direct link to Nerve — composure and lethality" translate="no">​</a></h3>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Tier</th><th>Perk</th><th>Effect</th></tr></thead><tbody><tr><td>1</td><td>Guild Repute</td><td>You gain Expertise in Intimidation or Persuasion.</td></tr><tr><td>1</td><td>Cold Blooded</td><td>Once per turn when you hit with an attack, gain Temporary HP equal to your Proficiency Bonus.</td></tr><tr><td>2</td><td>Ghost Step</td><td>You can take the Hide action as a Bonus Action, and have Advantage on Stealth checks in Dim Light or Darkness.</td></tr><tr><td>2</td><td>Deadeye</td><td>Your attacks score a Critical Hit on a 19–20 if you have advantage on the attack roll.</td></tr><tr><td>3</td><td>Killer Instinct</td><td>When you reduce a creature to 0 HP on your turn, you can spend 2 Charge to move up to half your Speed and make one weapon attack as part of the same action.</td></tr><tr><td>4</td><td>Ice in the Veins</td><td>Wisdom or Charisma +2 (max 22). When you would enter Burnout, you can make a Wisdom saving throw (DC 5 + the total Strain of your installed grafts). On a success, you don&#x27;t enter Burnout and stay at 0 Humanity.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="graft-catalog">Graft Catalog<a href="#graft-catalog" class="hash-link" aria-label="Direct link to Graft Catalog" title="Direct link to Graft Catalog" translate="no">​</a></h2>
+<p>Grafts are sorted by body slot, and each slot holds one graft. The eight body slots match the maximum Graft Capacity of 8; the Core slot is always filled by your specialization (Runelock Gauntlet, Weavelink Circlet, or Hourglass Core).</p>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<table><thead><tr><th>Graft</th><th>Slot</th><th>Min. Level</th><th>Strain</th><th>Effect</th></tr></thead><tbody><tr><td>Seeker&#x27;s Lenses</td><td>Eyes</td><td>1</td><td>1</td><td>Arcane Lenses range becomes 120 ft, and you can study a creature as part of the Attack action.</td></tr><tr><td>Marksman&#x27;s Lens</td><td>Eyes</td><td>5</td><td>1</td><td>Your ranged attacks ignore Half Cover; you have Advantage on Perception checks that rely on sight.</td></tr><tr><td>Mnemonic Crystal</td><td>Mind</td><td>1</td><td>1</td><td>Once per Short Rest, as a Bonus Action, regain 1 Charge (from level 2).</td></tr><tr><td>Ioun Socket</td><td>Mind</td><td>9</td><td>2</td><td>Place an Ioun stone safely in the socket. It is immune to any damage and can only be removed by the graftwright as an action or by another creature when the graftwright is incapacitated</td></tr><tr><td>Mithral Lacing</td><td>Bones</td><td>1</td><td>1</td><td>Your Hit Point maximum increases by your Graftwright level.</td></tr><tr><td>Adamantine Marrow</td><td>Bones</td><td>5</td><td>1</td><td>When you score a Critical Hit with a melee attack, roll one additional weapon damage die.</td></tr><tr><td>Dwarven Frame</td><td>Bones</td><td>7</td><td>2</td><td>You take half falling damage and have Advantage on saves against being moved or knocked Prone.</td></tr><tr><td>Haste Filament</td><td>Nerves</td><td>1</td><td>1</td><td>When an attack misses you, you can use your Reaction to move 10 ft without provoking Opportunity Attacks.</td></tr><tr><td>Warding Glyph</td><td>Nerves</td><td>5</td><td>1</td><td>You have Advantage on saves against the Stunned and Paralyzed conditions.</td></tr><tr><td>Scaleweave Skin</td><td>Skin</td><td>1</td><td>1</td><td>+1 bonus to AC while you aren&#x27;t wearing Heavy armor.</td></tr><tr><td>Elemental Sigil</td><td>Skin</td><td>5</td><td>1</td><td>Choose Fire or Cold when installed: you have Resistance to it.</td></tr><tr><td>Shadowweave Lining</td><td>Skin</td><td>9</td><td>2</td><td>As a Bonus Action, spend 1 Charge to become Invisible until you attack, use a Thread, or the end of your next turn.</td></tr><tr><td>Periapt Heart</td><td>Heart</td><td>1</td><td>1</td><td>Once per Long Rest, when you become Bloodied, regain 1d8 + your level HP (no action).</td></tr><tr><td>Purifying Gland</td><td>Heart</td><td>1</td><td>1</td><td>Resistance to Poison damage; Advantage on saves against the Poisoned condition.</td></tr><tr><td>Elixir Pump</td><td>Heart</td><td>7</td><td>2</td><td>As a Bonus Action, spend 1 Charge to regain 2d8 + your Constitution modifier HP.</td></tr><tr><td>Retracting Blades</td><td>Arms</td><td>1</td><td>2</td><td>Retractable blades: 1d8 Slashing, Finesse, Light; Mastery: Vex. Can&#x27;t be disarmed, and hand is free.</td></tr><tr><td>Forge Fists</td><td>Arms</td><td>1</td><td>2</td><td>Unarmed Strikes deal 1d6 Bludgeoning and push the target 10 ft once per turn on a hit.</td></tr><tr><td>Weavewire Lash</td><td>Arms</td><td>1</td><td>2</td><td>1d6 Slashing, Finesse, Reach 15 ft; once a turn on a hit you can attempt to Grapple the target.</td></tr><tr><td>Girallon Arms</td><td>Arms</td><td>5</td><td>2</td><td>Your Unarmed Strikes deal 1d8 Bludgeoning damage, gain the Heavy property, and always use Strength. You have Advantage on Strength checks to break objects or force open doors. If another feature sets your Unarmed Strike die, use the higher die.</td></tr><tr><td>Smokepowder Cannon</td><td>Arms</td><td>5</td><td>2</td><td>As an action, spend 1 Charge: each creature in a 15-ft radius within 60 ft makes a Dex save; 4d6 Fire, half on a success (+1d6 per 2 levels above 5).</td></tr><tr><td>Springheel Graft</td><td>Legs</td><td>1</td><td>1</td><td>Your jump distances triple, and you can jump a second time in mid-air once per turn.</td></tr><tr><td>Clockwork Legs</td><td>Legs</td><td>5</td><td>1</td><td>Your Speed increases by 10 ft, and you can stand from Prone using only 5 ft of movement.</td></tr></tbody></table>
+<h2 class="anchor anchorTargetStickyNavbar_Vzrq" id="designer-notes">Designer Notes<a href="#designer-notes" class="hash-link" aria-label="Direct link to Designer Notes" title="Direct link to Designer Notes" translate="no">​</a></h2>
+<p>The class is built so that power is always available but never free: Charge refreshes on a Short Rest like a Monk&#x27;s Focus, while Humanity is the long-term tax that makes the table feel the cost of every graft.</p>
+<ul>
+<li class=""><strong>Benchmarks.</strong> Weavethief should land near a Sorcerer&#x27;s single-target control at lower area damage, and Quicksilver near a Rogue or Monk in mobility with slightly higher burst. Playtest at levels 3, 7, 11, and 17.</li>
+<li class=""><strong>Burnout is a dial.</strong> For grittier games, use a base of 8 instead of 10 for the Humanity maximum. For heroic games, use 12, or let Burnout end after 3 rounds instead of 1 minute.</li>
+<li class=""><strong>Watch points.</strong> Stolen Moment plus Redline gives a Quicksilver a huge spike turn at 14+; if it dominates, make Stolen Moment deny Redline that round. Weavethief&#x27;s big Threads are capped (Unravel once per Long Rest, Weave Overload only frees 1–2 Charge Threads); watch Mindburn volume at levels 10–13.</li>
+<li class=""><strong>Setting.</strong> The class assumes the Forgotten Realms&#x27; magic-science corners: Lantan&#x27;s Gondsmen, Waterdeep&#x27;s artificers, and Netherese arcanology. Graftwrights fit any campaign where artificers exist; smokepowder firearms are optional.</li>
+<li class=""><strong>Original content.</strong> The class is inspired by the cyberpunk genre and reskinned for the Realms; Girallon Arms is a deliberate nod to the source&#x27;s ape-arms.</li>
+</ul>
+<p><strong>Open question:</strong> should Graftwright gain a Prestige Level (PL 21+) path like the Pugilist in this project? It would slot naturally onto Burnout and Living Construct.</p></div><footer class="theme-doc-footer docusaurus-mt-lg"><div class="row margin-top--sm theme-doc-footer-tags-row"><div class="col"><b>Tags:</b><ul class="tags_jXut padding--none margin-left--sm"><li class="tag_QGVx"><a rel="tag" class="tag_zVej tagRegular_sFm0" href="/The-Wandering-Oracle/docs/tags/class">class</a></li><li class="tag_QGVx"><a rel="tag" class="tag_zVej tagRegular_sFm0" href="/The-Wandering-Oracle/docs/tags/homebrew">homebrew</a></li></ul></div></div></footer></article><nav class="docusaurus-mt-lg pagination-nav" aria-label="Docs pages"><a class="pagination-nav__link pagination-nav__link--prev" href="/The-Wandering-Oracle/docs/homebrew/classes/exorcist"><div class="pagination-nav__sublabel">Previous</div><div class="pagination-nav__label">Exorcist</div></a><a class="pagination-nav__link pagination-nav__link--next" href="/The-Wandering-Oracle/docs/homebrew/classes/greaser"><div class="pagination-nav__sublabel">Next</div><div class="pagination-nav__label">Greaser</div></a></nav></div></div><div class="col col--3"><div class="tableOfContents_bqdL thin-scrollbar theme-doc-toc-desktop"><ul class="table-of-contents table-of-contents__left-border"><li><a href="#the-graftwright-class" class="table-of-contents__link toc-highlight">The Graftwright Class</a><ul><li><a href="#overview" class="table-of-contents__link toc-highlight">Overview</a></li><li><a href="#grafts-in-the-realms" class="table-of-contents__link toc-highlight">Grafts in the Realms</a></li><li><a href="#creating-a-graftwright" class="table-of-contents__link toc-highlight">Creating a Graftwright</a></li></ul></li><li><a href="#graftwright-table" class="table-of-contents__link toc-highlight">Graftwright Table</a></li><li><a href="#class-features" class="table-of-contents__link toc-highlight">Class Features</a><ul><li><a href="#hit-points" class="table-of-contents__link toc-highlight">Hit Points</a></li><li><a href="#proficiencies" class="table-of-contents__link toc-highlight">Proficiencies</a></li><li><a href="#equipment" class="table-of-contents__link toc-highlight">Equipment</a></li><li><a href="#multiclassing" class="table-of-contents__link toc-highlight">Multiclassing</a></li><li><a href="#grafts" class="table-of-contents__link toc-highlight">Grafts</a></li><li><a href="#arcane-lenses" class="table-of-contents__link toc-highlight">Arcane Lenses</a></li><li><a href="#charge" class="table-of-contents__link toc-highlight">Charge</a></li><li><a href="#overchannel" class="table-of-contents__link toc-highlight">Overchannel</a></li><li><a href="#skill-trees" class="table-of-contents__link toc-highlight">Skill Trees</a></li><li><a href="#graftwright-specialization" class="table-of-contents__link toc-highlight">Graftwright Specialization</a></li><li><a href="#ability-score-improvement" class="table-of-contents__link toc-highlight">Ability Score Improvement</a></li><li><a href="#extra-attack" class="table-of-contents__link toc-highlight">Extra Attack</a></li><li><a href="#sellswords-instincts" class="table-of-contents__link toc-highlight">Sellsword&#39;s Instincts</a></li><li><a href="#redline" class="table-of-contents__link toc-highlight">Redline</a></li><li><a href="#integrated-arsenal" class="table-of-contents__link toc-highlight">Integrated Arsenal</a></li><li><a href="#ability-score-improvement-1" class="table-of-contents__link toc-highlight">Ability Score Improvement</a></li><li><a href="#living-legend" class="table-of-contents__link toc-highlight">Living Legend</a></li></ul></li><li><a href="#humanity--burnout" class="table-of-contents__link toc-highlight">Humanity &amp; Burnout</a><ul><li><a href="#burnout" class="table-of-contents__link toc-highlight">Burnout</a></li><li><a href="#example" class="table-of-contents__link toc-highlight">Example</a></li></ul></li><li><a href="#skill-trees-1" class="table-of-contents__link toc-highlight">Skill Trees</a><ul><li><a href="#forged--toughness-and-raw-force" class="table-of-contents__link toc-highlight">Forged — toughness and raw force</a></li><li><a href="#swift--speed-and-evasion" class="table-of-contents__link toc-highlight">Swift — speed and evasion</a></li><li><a href="#artifice--weapons-and-gear" class="table-of-contents__link toc-highlight">Artifice — weapons and gear</a></li><li><a href="#mind--processing-and-tactics" class="table-of-contents__link toc-highlight">Mind — processing and tactics</a></li><li><a href="#nerve--composure-and-lethality" class="table-of-contents__link toc-highlight">Nerve — composure and lethality</a></li></ul></li><li><a href="#graft-catalog" class="table-of-contents__link toc-highlight">Graft Catalog</a></li><li><a href="#designer-notes" class="table-of-contents__link toc-highlight">Designer Notes</a></li></ul></div></div></div></div></main></div></div></div><footer class="theme-layout-footer footer footer--dark"><div class="container container-fluid"><div class="row footer__links"><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Handbook</div><ul class="footer__items clean-list"><li class="footer__item"><a class="footer__link-item" href="/The-Wandering-Oracle/docs/core/character/character-creation">Character Creation</a></li><li class="footer__item"><a class="footer__link-item" href="/The-Wandering-Oracle/docs/core/gameplay/gameplay-rules">Gameplay Rules</a></li><li class="footer__item"><a class="footer__link-item" href="/The-Wandering-Oracle/docs/homebrew/items/homebrew-system-&amp;-index">Homebrew Index</a></li></ul></div><div class="theme-layout-footer-column col footer__col"><div class="footer__title">Community</div><ul class="footer__items clean-list"><li class="footer__item"><a href="https://the-wandering-realm.fandom.com" target="_blank" rel="noopener noreferrer" class="footer__link-item">TWR Fandom Wiki<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li><li class="footer__item"><a href="https://github.com/Sazendrak/The-Wandering-Handbook" target="_blank" rel="noopener noreferrer" class="footer__link-item">GitHub<svg width="13.5" height="13.5" aria-label="(opens in new tab)" class="iconExternalLink_nPIU"><use href="#theme-svg-external-link"></use></svg></a></li></ul></div></div><div class="footer__bottom text--center"><div class="footer__copyright">Content sourced from The Wandering Realm Fandom Wiki. Site built with Docusaurus.</div></div></div></footer></div>
+</body>
+</html>

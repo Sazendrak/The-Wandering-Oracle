@@ -829,6 +829,49 @@
     "automation": null
   },
   {
+    "name": "Faux Phantasm",
+    "level": 6,
+    "school": "Conjuration",
+    "casttime": "1 action",
+    "range": "30 feet",
+    "duration": "8 hours",
+    "description": "*   **Casting Time**: 1 action\n*   **Range**: 30 feet\n*   **Components**: V, S, M (a shard of glass wrapped in fleece)\n*   **Duration**: 8 hours\n\n**Description**\n\nYou conjure a phantom force in an unoccupied space that you can see within range. It is an intangible, invulnerable construct of force that cannot be seen by anyone except you. They act on their own initiative and the only action they can take is the Attack (one attack only), Dodge, or Help action. You can communicate with them telepathically, and they perform simple tasks at your command until the spell ends. Once you give the command, the phantom performs the task to the best of its ability until it completes the task, then waits for your next command. Any spell or effect which would detect its presence or school of magic discerns it as a type of illusion.\n\nThe phantom can move up to your speed in any direction on their turn; if they come within 5 feet of a creature during this movement, they can use their Attack action to make a melee spell attack using your spellcasting ability modifier, dealing 4d8 Force damage on a hit and forcing the target to make an Intelligence saving throw.\n\nOn a success the phantom becomes tangible and visible to the target until the start of the phantom\u2019s next turn or until their target is reduced to 0 hit points. While tangible the phantom has AC 20, hit points equal to your spellcasting ability score, and immunity to all conditions. If it has to make a saving throw, it uses your saving throw bonus for the roll. On a failure the phantom remains intangible and cannot be seen or interacted with.\n\nThe phantom remains for the duration or until killed by a creature. It cannot be dispelled with Dispel Magic unless cast at 9th level, and any attempts to do so with a lower level spell slot fail and the spell slot is wasted. A Disintegrate spell or other effect that can destroy constructs of force can destroy the phantom instantly.",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a shard of glass wrapped in fleece"
+    },
+    "automation": [
+      {
+        "type": "target",
+        "target": "each",
+        "effects": [
+          {
+            "type": "attack",
+            "hit": [
+              {
+                "type": "save",
+                "stat": "int",
+                "fail": [
+                  {
+                    "type": "damage",
+                    "damage": "4d8[force]"
+                  }
+                ],
+                "success": []
+              }
+            ],
+            "miss": []
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "You conjure a phantom force in an unoccupied space that you can see within range. It is an intangible, invulnerable construct of force that cannot be seen by anyone except you. They act on their own initiative and the only action they can take is the Attack (one attack only), Dodge, or Help action. You can communicate with them telepathically, and they perform simple tasks at your command until the spell ends. Once you give the command, the phantom performs the task to the best of its ability until it completes the task, then waits for your next command. Any spell or effect which would detect its presence or school of magic discerns it as a type of illusion.\n\nThe phantom can move up to your speed in any direction on their turn; if they come within 5 feet of a creature during this movement, they can use their Attack action to make a melee spell attack using your spellcasting ability modifier, dealing 4d8 Force damage on a hit and forcing the target to make an Intelligence saving throw.\n\nOn a success the phantom becomes tangible and visible to the target until the start of the phantom\u2019s next turn or until their target is reduced to 0 hit points. While tangible the phantom has AC 20, hit points equal to your spellcasting ability score, and immunity to all conditions. If it has to make a saving throw, it uses your saving throw bonus for the roll. On a failure the phantom remains intangible and cannot be seen or interacted with.\n\nThe phantom remains for the duration or until killed by a creature. It cannot be dispelled with Dispel Magic unless cast at 9th level, and any attempts to do so with a lower level spell slot fail and the spell slot is wasted. A Disintegrate spell or other effect that can destroy constructs of force can destroy the phantom instantly."
+      }
+    ]
+  },
+  {
     "name": "Fey Duelist",
     "level": 0,
     "school": "Unknown",
@@ -1312,6 +1355,40 @@
       {
         "type": "text",
         "text": "A pillar of radiance rises from a point you can see, enclosing an area of up to a 360ft radius, and 1 mile high in bright light. When you cast this spell, creatures of your choice must make a Constitution saving throw or be blinded for 1 minute. They may repeat the saving throw at the end of their turn, ending the blindness on a success.\n\nEach round that you maintain concentration produces an additional effect, in addition to the last:\n\n*   Healing Waves (Round 2): Creatures and objects within the area regain hit points equal to your spellcasting modifier. Creatures of an alignment you choose receive no healing and instead take the same amount as radiant damage so long as they have no fewer than half their hit points total.\n*   Community (Round 3): Up to 5 willing creatures within the area can each sacrifice a number of hit points up to half your level. These hit points are represented as a pool of temporary hit points that can be divided as you choose among any number of creatures that you can see within range. Creatures can only sacrifice hit points once over the duration of the spell.\n*   Vitality (Round 4): Creatures and objects within the area gain your choice of either bludgeoning, piercing or slashing damage resistance until the start of your next turn. Creatures of an alignment you choose receive no resistances and instead lose resistances, if any, of the chosen damage types until the start of your next turn.\n*   Guiding Light (Rounds 5): Creatures within the area gain a 1d4 bonus to ability checks and saving throws until the start of your next turn. Creatures of an alignment you choose instead receive a 1d4 penalty to ability checks and saving throws until the start of your next turn."
+      }
+    ]
+  },
+  {
+    "name": "Jerry's Second Skin",
+    "level": 3,
+    "school": "Abjuration",
+    "casttime": "1 Action",
+    "range": "Self",
+    "duration": "1 Minute (Concentration)",
+    "description": "*   **Range**: Self\n*   **Components**: V, S, M (The shed skin of a reptile)\n*   **Duration**: 1 Minute (Concentration)\n\n**Description**\n\nThe spell grows a protective layer of magical skin over your own that perfectly mimics its looks and feeling.\n\nWhen you are targeted by a spell with a range of touch or effect that requires touch to activate such as a Fire Elemental's \"Fire Form,\" that spell or effect is has its damage / healing reduced by the caster's casting modifier. If upcasted the caster can dispel this using a Bonus Action.\n\n**Important Clarification**: This spell reduces healing as well if that healing is applied through cure wounds as it is a touch based spell.",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "The shed skin of a reptile"
+    },
+    "automation": [
+      {
+        "type": "target",
+        "target": "self",
+        "effects": [
+          {
+            "type": "ieffect2",
+            "name": "Jerry's Second Skin",
+            "tick_on_caster": true,
+            "conc": true,
+            "duration": 10
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "The spell grows a protective layer of magical skin over your own that perfectly mimics its looks and feeling.\n\nWhen you are targeted by a spell with a range of touch or effect that requires touch to activate such as a Fire Elemental's \"Fire Form,\" that spell or effect is has its damage / healing reduced by the caster's casting modifier. If upcasted the caster can dispel this using a Bonus...",
+        "title": "Jerry's Second Skin"
       }
     ]
   },
@@ -2744,6 +2821,51 @@
     ]
   },
   {
+    "name": "Thuviel's Omen",
+    "level": 8,
+    "school": "Illusion",
+    "casttime": "1 hour",
+    "range": "60ft (120ft sphere)",
+    "duration": "10 days",
+    "description": "*   **Casting Time**: 1 hour\n*   **Range**: 60ft (120ft sphere)\n*   **Components**: V, S, M (a black rose with thorns)\n*   **Duration**: 10 days\n\n**Description**\n\nOmens of doom and fortune mark your passage, as illusory phenomena alter perceptions and influence the decisions of those around you.\n\nWhen casting this spell choose Weal or Woe, and target one creature or object that is Huge or smaller; an unwilling creature must succeed on a Wisdom saving throw or be cursed for the duration. You can designate creatures to be unaffected by it when you cast this spell. Whenever a creature comes within 120ft of the target or starts their turn within range they must succeed on an Intelligence saving throw (not including the target) or take 5d10 psychic damage and be afflicted by phantasmal experiences perceivable only to that creature; they do not need to repeat the saving throw while affected. They interpret these experiences as omens of doom or fortune, which can include sound, smell, temperature and other tactile elements. They could be mundane events or phenomena that nonetheless have a negative or positive context based on the target's own experiences, drawing on the target's memories, personality and beliefs to produce convincing phenomena to interact with. While affected, any physical interactions with these phenomena are rationalized as real or normal.\n\n**Weal**: The affected creature has the Charmed condition. A Charmed creature has disadvantage on Intelligence skill checks made to discern signs, recall information and investigate traps and other related phenomena within range. Additionally, take note of their current activities or course of action (DMs discretion); they will continue to pursue their current course of action to the best of their ability, even when external creatures, environmental effects or other outside influences other than the target would deter them. The target has a bonus to Charisma skill checks made to persuade affected creatures to change their current course of action equal to your spellcasting ability modifier. If this would cause the creature to make decisions that would harm it, they may repeat the saving throw. On a successful save they take 5d10 psychic damage and the effect ends.\n\n**Woe**: The affected creature has the Frightened condition. A Frightened creature has disadvantage on Charisma skill checks made to conceal their emotions, intentions or current thoughts and reasoning. Additionally, take note of their current activities or course of action (DMs discretion); they will refrain from pursuing their current course of action to the best of their ability, even when external creatures, environmental effects or other outside influences other than the target would encourage them. The target has a bonus to Charisma skill checks made to persuade affected creatures to change their current course of action equal to your spellcasting ability modifier. If this would cause the creature to make decisions that would harm it, they may repeat the saving throw. On a successful save they take 5d10 psychic damage and the effect ends.\n\n**Ending the effect**: If the Frightened or Charmed creature ends its turn more than 120 feet away from the target, the target makes an Intelligence saving throw. ending the effect on a success. When the effect ends, the target takes 5d10 psychic damage.",
+    "components": {
+      "verbal": true,
+      "somatic": true,
+      "material": "a black rose with thorns"
+    },
+    "automation": [
+      {
+        "type": "target",
+        "target": "each",
+        "effects": [
+          {
+            "type": "save",
+            "stat": "wis",
+            "fail": [
+              {
+                "type": "damage",
+                "damage": "5d10[psychic]"
+              },
+              {
+                "type": "ieffect2",
+                "name": "Charmed"
+              },
+              {
+                "type": "ieffect2",
+                "name": "Frightened"
+              }
+            ],
+            "success": []
+          }
+        ]
+      },
+      {
+        "type": "text",
+        "text": "Omens of doom and fortune mark your passage, as illusory phenomena alter perceptions and influence the decisions of those around you.\n\nWhen casting this spell choose Weal or Woe, and target one creature or object that is Huge or smaller; an unwilling creature must succeed on a Wisdom saving throw or be cursed for the duration. You can designate creatures to be unaffected by it when you cast this spell. Whenever a creature comes within 120ft of the target or starts their turn within range they must succeed on an Intelligence saving throw (not including the target) or take 5d10 psychic damage and be afflicted by phantasmal experiences perceivable only to that creature; they do not need to repeat the saving throw while affected. They interpret these experiences as omens of doom or fortune, which can include sound, smell, temperature and other tactile elements. They could be mundane events or phenomena that nonetheless have a negative or positive context based on the target's own experiences, drawing on the target's memories, personality and beliefs to produce convincing phenomena to interact with. While affected, any physical interactions with these phenomena are rationalized as real or normal.\n\n**Weal**: The affected creature has the Charmed condition. A Charmed creature has disadvantage on Intelligence skill checks made to discern signs, recall information and investigate traps and other related phenomena within range. Additionally, take note of their current activities or course of action (DMs discretion); they will continue to pursue their current course of action to the best of their ability, even when external creatures, environmental effects or other outside influences other than the target would deter them. The target has a bonus to Charisma skill checks made to persuade affected creatures to change their current course of action equal to your spellcasting ability modifier. If this would cause the creature to make decisions that would harm it, they may repeat t"
+      }
+    ]
+  },
+  {
     "name": "Thuviel's Vindication",
     "level": 7,
     "school": "Enchantment",
@@ -3088,6 +3210,21 @@
         "text": "The attacker must make a constitution saving throw. On a failed save, the creature is teleported to an unoccupied space you can see within 30 ft of you. If the result of this teleport places the target in a location where the attack would no longer be in range, it misses."
       }
     ]
+  },
+  {
+    "name": "Weavethief",
+    "level": 0,
+    "school": "Unknown",
+    "casttime": "1 Action",
+    "range": "Self",
+    "duration": "Instantaneous",
+    "description": "Weavethieves fight from inside the Weave. Through a rune-etched circlet they pluck threads of magic running through every mind and Construct, unravelling foes from a distance before anyone knows where the attack came from. Many learned the craft from Netherese texts best left unread.\n\n## Weavelink Circlet\n\n*3rd level*\n\nYou gain the Weavelink Circlet core graft (Strain 1). You know three Threads from the list below, and learn one more at levels 6, 10, and 14. Whenever you gain a level, you can swap one Thread you know for another.\n\n**Using Threads.** A Thread is an action unless it says otherwise. It targets a creature or object you can see within 60 feet and costs the listed Charge. Saves use your Graft DC. Threads aren't spells and can't be Counterspelled, but they are magical.\n\n**What can be threaded.** Threads travel along the Weave itself, so any creature with a mind and any Construct is a valid target. Constructs have Disadvantage on saves against your Threads, and Threads fail inside an antimagic field.\n\n## Intrusion\n\n*3rd level*\n\nAs a Bonus Action, mark a creature you can see within 60 feet for 1 minute. It has Disadvantage on the first saving throw it makes against your Threads each turn, and it can't benefit from the Invisible condition against you.\n\n## Twin Thread\n\n*6th level*\n\nWhen you use a Thread that targets one creature, you can spend 1 extra Charge to target a second creature within 30 feet of the first.\n\n## Borrowed Senses\n\n*10th level*\n\nAs an action, spend 1 Charge to see and hear through a creature or object you have affected with a Thread or marked, for up to 1 minute (Concentration), regardless of distance on the same plane. You can use Threads through it as if you stood in its space.\n\n## Weave Overload\n\n*14th level*\n\nOnce per Long Rest, as a Bonus Action, unspool every thread at once for 1 minute. During that time, Threads that cost 1 or 2 Charge cost 0 Charge instead, but each one you use spends 1 Humanity.\n\n## Thread List\n\n| Thread | Level | Charge | Save | Effect |\n| --- | --- | --- | --- | --- |\n| Sense Thread | 3 | 0 (Bonus Action) | \u2014 | For 1 minute, you know the location of every creature and object within 30 ft of the target. |\n| Arc Surge | 3 | 1 | Con | 3d8 Lightning, half on a success. +1d8 per extra Charge spent. |\n| Blinding Thread | 3 | 1 | Wis | Target is Blinded beyond 10 ft until the end of its next turn. |\n| Binding Thread | 3 | 1 | Con | Target's Speed is 0 until the end of its next turn. |\n| Fumbling Thread | 3 | 1 | Dex | Target has Disadvantage on its next attack roll, and can't use Reactions until the start of your next turn. |\n| Forgetting Thread | 3 | 1 | Int | Target forgets it noticed you; you can take the Hide action immediately, even in plain sight. |\n| Kindling Thread | 6 | 2 | Con | 3d6 Fire, then 1d6 Fire at the start of each of its turns for 1 minute (repeats save to end). |\n| Rot Thread | 6 | 2 | Con | 2d8 Poison, half on a success. On a failure, at the start of the target's next turn the thread jumps to another creature of your choice within 10 ft of it, which must make the same save against the same effect. It jumps only once. |\n| Mindburn | 10 | 3 | Int | 6d10 Psychic, half on a success. A Bloodied target takes an extra 2d10. |\n| Fury Thread | 10 | 3 | Wis | For 1 minute, the target must attack the nearest other creature on its turn (repeats save each turn). |\n| Hush Thread | 10 | 3 | Con | Target is Deafened and can't cast spells with a Verbal component until the end of its next turn. |\n| Severed Thread | 10 | 3 | Con | Target gains no benefit from magic items it wears or wields until the end of its next turn. A Construct is Incapacitated instead. |\n| Fray the Weave | 10 | 3 | Con | Target loses one damage Resistance you learned by Studying it, for 1 minute (repeats save each turn). |\n| Unravel | 14 | 5 | Con | Once per Long Rest. Target is Incapacitated for 1 minute (repeats save each turn). On a success, it takes 4d10 Psychic instead. |\n| Puppet Thread | 14 | 4 | Wis | Target uses its Reaction to move up to half its Speed and make one attack against a creature",
+    "components": {
+      "verbal": false,
+      "somatic": false,
+      "material": ""
+    },
+    "automation": null
   },
   {
     "name": "Weighted Weapon",

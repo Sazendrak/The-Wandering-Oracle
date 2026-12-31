@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "generated": "2026-10-27T14:16:20.160Z",
+    "generated": "2026-12-31T00:41:52.177Z",
     "source": "The Wandering Handbook — Phase 11",
-    "total_classes": 37,
-    "total_subclasses": 115
+    "total_classes": 38,
+    "total_subclasses": 117
   },
   "classes": [
     {
@@ -532,6 +532,106 @@
       "tool_proficiencies": [],
       "level_table": [],
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Exorcist"
+    },
+    {
+      "slug": "graftwright",
+      "name": "Graftwright",
+      "primary_ability": null,
+      "saving_throws": [
+        "Proficiencies:** Dexterity",
+        "Constitution"
+      ],
+      "armor_proficiencies": [
+        "Training:** Light and Medium armor"
+      ],
+      "weapon_proficiencies": [
+        "Simple and Martial weapons (and Lantanese smokepowder firearms",
+        "if your campaign uses them)"
+      ],
+      "tool_proficiencies": [],
+      "level_table": [
+        {
+          "level": 1,
+          "features": "Grafts, Arcane Lenses"
+        },
+        {
+          "level": 2,
+          "features": "Charge, Overchannel, Skill Trees"
+        },
+        {
+          "level": 3,
+          "features": "Graftwright Specialization"
+        },
+        {
+          "level": 4,
+          "features": "Ability Score Improvement"
+        },
+        {
+          "level": 5,
+          "features": "Extra Attack, Sellsword's Instincts"
+        },
+        {
+          "level": 6,
+          "features": "Specialization feature"
+        },
+        {
+          "level": 7,
+          "features": "Perk"
+        },
+        {
+          "level": 8,
+          "features": "Ability Score Improvement"
+        },
+        {
+          "level": 9,
+          "features": "Perk"
+        },
+        {
+          "level": 10,
+          "features": "Specialization feature"
+        },
+        {
+          "level": 11,
+          "features": "Redline, Integrated Arsenal"
+        },
+        {
+          "level": 12,
+          "features": "Ability Score Improvement"
+        },
+        {
+          "level": 13,
+          "features": "Perk"
+        },
+        {
+          "level": 14,
+          "features": "Specialization feature"
+        },
+        {
+          "level": 15,
+          "features": "Perk"
+        },
+        {
+          "level": 16,
+          "features": "Ability Score Improvement"
+        },
+        {
+          "level": 17,
+          "features": "Perk"
+        },
+        {
+          "level": 18,
+          "features": "Perk"
+        },
+        {
+          "level": 19,
+          "features": "Ability Score Improvement"
+        },
+        {
+          "level": 20,
+          "features": "Living Legend"
+        }
+      ],
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Graftwright"
     },
     {
       "slug": "greaser",
@@ -2336,6 +2436,12 @@
       "source_url": "https://the-wandering-realm.fandom.com/wiki/The_Extraplanar"
     },
     {
+      "slug": "the-netjeru",
+      "name": "The Netjeru",
+      "parent_class": "Warlock",
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/The_Netjeru"
+    },
+    {
       "slug": "the-undead-lord",
       "name": "The Undead lord",
       "parent_class": "Sorcerer",
@@ -2364,6 +2470,12 @@
       "name": "Unfettered",
       "parent_class": "Unknown",
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Unfettered"
+    },
+    {
+      "slug": "warrior-of-the-spirit",
+      "name": "Warrior of the Spirit",
+      "parent_class": "Monk",
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Warrior_of_the_Spirit"
     },
     {
       "slug": "warrior-of-the-unbound-mind",

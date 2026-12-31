@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-10-27T14:16:20.164Z",
+    "generated": "2026-12-31T00:41:52.183Z",
     "source": "The Wandering Handbook — Phase 11",
-    "total_races": 23
+    "total_races": 24
   },
   "races": [
     {
@@ -62,6 +62,25 @@
       "ability_score_increases": [],
       "description": "## Description\n\nA rare type of kobold, with a stronger connection to true dragons. Often bearing the scale colors of their related dragons, and even some of their elemental abilities. Dragonwrought kobolds also tend to posses wings, and increased durability compared to the more common kobolds.\n\n## Languages\n\nYour character can speak, read and write common and draconic.\n\n## Creature Type\n\nYour draconic lineage makes you closer to the dragons than other kobolds. Your creature type is Dragon.\n\n## Size\n\nDragonwrought kobolds stand between 2 and 4 feet tall, and weigh between 30 and 45 pounds. Your size is small or tiny.\n\n## Speed\n\nYour base walking speed in 30 feet.\n\n## Darkvision\n\nYou can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can’t discern color in darkness, only shades of gray.\n\n## Draconic Wings\n\nYou either hatched with, or later grew a pair of leathery dragon wings. At 5th level, they become usable, granting you a flying speed of 30 feet.\n\n## Treasure Appraiser\n\nYou have a knack for appraising gemstones and other such treasures. By spending 1 minute studying an object, you can determine its approximate value to the nearest 100 gp.\n\n## Dragonwrought Lineage\n\nYour connection to dragons can manifest in a number of ways, choose one of the following traits when you select this race:\n\n*   **Draconic Endurance** - Your hit point maximum increases by 1, and it increases by 1 every time you gain a level.\n*   **Unhindered** - Magic cannot cause you to have the paralyzed condition.\n*   **Elemental Potency** - Once on each of your turns when you deal damage, you can deal 1d6 extra damage of a type correlating to your draconic lineage",
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Dragonwrought_Kobold"
+    },
+    {
+      "slug": "dune-dwarf",
+      "name": "Dune Dwarf",
+      "size": null,
+      "speed": 25,
+      "darkvision": null,
+      "ability_score_increases": [
+        {
+          "ability": "Constitution",
+          "bonus": 2
+        },
+        {
+          "ability": "Wisdom",
+          "bonus": 1
+        }
+      ],
+      "description": "## Ability Score Increase\n\nYour Constitution score increases by 2, and your Wisdom score increases by 1.\n\n## Age\n\nDwarves mature at the same rate as humans, but they're considered young until they reach the age of 50. On average, they live about 350 years.\n\n## Size\n\nDwarves stand between 4 and 5 feet tall and average about 150 pounds. Your size is Medium.\n\n## Speed\n\nYour base walking speed is 25 feet. Your speed is not reduced by wearing heavy armor.\n\n## Darkvision\n\nAccustomed to life underground, you have superior vision in dark and dim conditions. You can see in dim light within 60 feet of you as if it were bright light, and in darkness as if it were dim light. You can't discern color in darkness, only shades of gray.\n\n## Desertborn\n\nAccustomed to blistering sands and scorching heat, you have Resistance to Fire damage.\n\n## Dwarven Combat Training\n\nYou have proficiency with the battleaxe, handaxe, light hammer, and warhammer.\n\n## Tool Proficiency\n\nYou gain proficiency with the artisan's tools of your choice: Smith's tools, brewer's supplies, or mason's tools.\n\n## Stonecunning\n\nWhenever you make an Intelligence (History) check related to the origin of stonework, you are considered proficient in the History skill and add double your proficiency bonus to the check, instead of your normal proficiency bonus.\n\n## Languages\n\nYou can speak, read, and write Common and Dwarvish. Dwarvish is full of hard consonants and guttural sounds, and those characteristics spill over into whatever other language a dwarf might speak.\n\n## Sand Walk\n\nYou can move across difficult terrain without expending extra movement if you are using your walking speed on the ground or floor.\n\n## Emotional Bloodletting\n\nMillennia of offering emotions to the jinn has ingrained in your people a supernatural ability to suppress emotions. While you are Charmed or Frightened, you can use an action to vent your emotions, ending the condition and gaining 1d10 Temporary Hit Points. Once you use this action, you can’t use it again until you finish a Short or Long Rest.",
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Dune_Dwarf"
     },
     {
       "slug": "faerie-elf",

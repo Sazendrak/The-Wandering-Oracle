@@ -1,9 +1,9 @@
 {
   "_meta": {
-    "generated": "2026-10-27T14:16:20.163Z",
+    "generated": "2026-12-31T00:41:52.181Z",
     "source": "The Wandering Handbook — Phase 11",
     "total_feats": 34,
-    "total_boons": 48
+    "total_boons": 50
   },
   "feats": [
     {
@@ -287,6 +287,14 @@
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Blessing_of_Moradin"
     },
     {
+      "slug": "blessing-of-the-masked-lord-blessed-shadow",
+      "name": "Blessing of the Masked Lord (Blessed Shadow)",
+      "boon_type": "blessing",
+      "condition": null,
+      "description": "***Prerequisite:** Blessing of the Masked Lord (Soultheft), Blessing of the Masked Lord (Soulbind)*\n\n*The Masked Lord rewards your service by bestowing upon you a fragment of their own divine shadow.*\n\n**Living Shadow**. You can freely control your shadow, such as stretching or shrinking it by up to twice its dimensions, changing its orientation , or detaching it entirely. Detaching your shadow requires an action, and while detached it can move up to your speed in any direction each round while it remains attached to a surface that could produce a shadow, and replicates the effects of the Arcane Eye spell. The duration lasts until your shadow returns, is dispelled with spells or effects such as Dispel Magic or similar, or you dismiss your shadow as a bonus action.\n\nAdditionally, you gain a new way to exploit Souls:\n\n*   Manifest Ghost (5 uses). While under the effects of Eyes of the Dead, you may end the effect as an action and make the deceased soul corporeal temporarily, manifesting a Ghost that is under your control at the souls location which lasts until it is killed. It appears with temporary hit points equal to 2 x your spellcasting ability modifier, and it retains their original alignment, personality and memories from their life. You can communicate with it telepathically while it is manifested, issuing it commands that it will follow as accurately as possible, or lacking any orders, will defend itself against any hostile creatures it encounters. You may also use an Action to exert precise control over it, determining how it will act on its next turn. If it would force a creature to make a saving throw it uses your spellcasting ability modifier when determining the DC.\n\n*Note: (# uses) indicates the number of Soul Cage exploits that will be consumed when using the feature*",
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Blessing_of_the_Masked_Lord_(Blessed_Shadow)"
+    },
+    {
       "slug": "blessing-of-the-masked-lord-(soulbind)",
       "name": "Blessing of the Masked Lord (Soulbind)",
       "boon_type": "blessing",
@@ -341,6 +349,14 @@
       "condition": null,
       "description": "*The Cat Lord, god of tabaxi, sometimes confers the blessings of his people to those who prove to be great allies of his people.*\n\n*   You are granted Feline Agility.\n*   Your reflexes and agility allow you to move with a burst of speed. When you move on your tum in combat, you can double your speed until the end of the turn. Once you use this trait, you can't use it again until you move 0 feet on one of your turns.\n*   If you are a tabaxi and receive this boon, your walking speed increases by 15ft.",
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Blessing_of_the_Swift_Hunter"
+    },
+    {
+      "slug": "blessing-of-thoth",
+      "name": "Blessing of Thoth",
+      "boon_type": "blessing",
+      "condition": null,
+      "description": "Your writing implements are blessed by Thoth, the divine keeper of knowledge, writing, and magic.\n\n**Divine Inscription**\n\nSpell scroll scribing time is reduced by 30%.\n\n**Sacred Script**\n\nYou can read and understand any written language, including ancient and forgotten scripts.\n\n**Divine Schooling**\n\nYou can cast spells from spell scrolls even if the spell isn’t on your class’s spell list. You must still meet the scroll’s other requirements, including any applicable spellcasting ability check.\n\n*(For clarification magic items and scrolls are separate when accounting for crafting reduction)*",
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Blessing_of_Thoth"
     },
     {
       "slug": "blessing-of-understanding-(rework)",

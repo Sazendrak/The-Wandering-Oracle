@@ -1,8 +1,8 @@
 {
   "_meta": {
-    "generated": "2026-10-27T14:16:20.156Z",
+    "generated": "2026-12-31T00:41:52.171Z",
     "source": "The Wandering Handbook — Phase 11",
-    "total_items": 239
+    "total_items": 242
   },
   "items": [
     {
@@ -37,6 +37,17 @@
       "description": "A beautiful blue and white feather that when worn ones hair will billow majestically, even if there is no wind present as a bonus action; works with the cloak of billowing.",
       "automation": null,
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Aci_Feather"
+    },
+    {
+      "slug": "aegis-bow",
+      "name": "Aegis Bow",
+      "type": "Weapon",
+      "subtype": "longbow",
+      "rarity": "rare",
+      "requires_attunement": false,
+      "description": "**Shifting Form",
+      "automation": null,
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Aegis_Bow"
     },
     {
       "slug": "alchemist's-soothing-tea",
@@ -774,6 +785,17 @@
       "description": "*The spear once used by the Storm Maiden of Norland, Hergatha, was said to be lost following her ultimate defeat during her efforts to conquer the Sea of Swords. It was written to have been bestowed by Tempus, but rumors whisper that it was actually bestowed to her by Valkur.*\n\nYou gain a +3 bonus to attack and damage rolls made with this magic weapon. In addition, the weapon ignores resistance to piercing damage.",
       "automation": null,
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Craorag_Dromlach"
+    },
+    {
+      "slug": "crossbow-of-four",
+      "name": "Crossbow of Four",
+      "type": "Weapon",
+      "subtype": "any crossbow",
+      "rarity": "very rare",
+      "requires_attunement": true,
+      "description": "This white crossbow is set with four gemstones: a ruby, an emerald, a sapphire, and a diamond. Attacks with this crossbow deals damage with 2 dies instead 1 (2d6 for hand, 2d8 for light and 2d10 for heavy). When you make an attack with this crossbow, you can conjure an elemental bolt as part of the attack. Using this bolt changes the damage type.\n\nArrow of Air. On a hit, the bolt of air deals lightning damage.\n\nArrow of Earth. On a hit, the bolt of earth deals magical bludgeoning damage.\n\nArrow of Fire. On a hit, the bolt of fire deals fire damage.\n\nArrow of Water. On a hit, the bolt of water deals cold damage.",
+      "automation": null,
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Crossbow_of_Four"
     },
     {
       "slug": "crown-of-the-four-seasons",
@@ -1841,6 +1863,17 @@
       "description": "This ring stores spells cast into it, holding them until the wearer uses them. The ring can store a single level 1 spell (Casted with a first level slot), but the casting time for this spell is automatically a reaction rather than an action or bonus action. Only one of these rings can be worn at a time, if another Ring of Triggered Spells is equipped both cease to function, and you cannot cast spells from it. This trigger must be specified when the spell is stored into the ring. For example: A Cure Wounds spell is triggered as a reaction if the wearer becomes bloodied. While wearing this ring, you can cast any spell stored in it. The spell uses the slot level, spell save DC, spell attack bonus, and spellcasting ability of the original caster, but is otherwise treated as if you cast the spell. The spell cast from the ring is no longer stored in it, freeing up space.",
       "automation": null,
       "source_url": "https://the-wandering-realm.fandom.com/wiki/Ring_of_Triggered_Spells"
+    },
+    {
+      "slug": "robe-of-thayan-arcana",
+      "name": "Robe of Thayan Arcana",
+      "type": "Wondrous",
+      "subtype": null,
+      "rarity": "very rare",
+      "requires_attunement": true,
+      "description": "Mysterious symbols decorate this deep-red robe. You gain the following benefits while wearing the robe.",
+      "automation": null,
+      "source_url": "https://the-wandering-realm.fandom.com/wiki/Robe_of_Thayan_Arcana"
     },
     {
       "slug": "rocket-pack",
